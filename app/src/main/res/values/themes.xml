@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SmartBudget" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Brand gold palette -->
+        <item name="colorPrimary">#F5A623</item>
+        <item name="colorPrimaryVariant">#E8900A</item>
+        <item name="colorOnPrimary">#0D0D0D</item>
+        <item name="colorSecondary">#FFB300</item>
+        <item name="colorOnSecondary">#0D0D0D</item>
+        <item name="colorTertiary">#FFD54F</item>
+
+        <!-- Dark background system — NOTE: android:colorBackground, pas colorBackground -->
+        <item name="colorSurface">#1A1200</item>
+        <item name="colorSurfaceVariant">#1F1800</item>
+        <item name="android:colorBackground">#0D0D0D</item>
+        <item name="colorOnBackground">#FFFFFF</item>
+        <item name="colorOnSurface">#FFFFFF</item>
+        <item name="colorOnSurfaceVariant">#B3B3B3</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#0D0D0D</item>
+    </style>
+    <style name="GoldDatePickerTheme" parent="Theme.AppCompat.Dialog">
+        <!-- Fond sombre du dialog -->
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorBackground">#0D0D0D</item>
+
+        <!-- Couleur principale = gold (boutons OK/Annuler, date sélectionnée) -->
+        <item name="colorAccent">#F5A623</item>
+        <item name="colorPrimary">#F5A623</item>
+        <item name="colorPrimaryDark">#E8900A</item>
+
+        <!-- Texte du header (jour sélectionné) -->
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#888888</item>
+
+        <!-- Fond du header gold foncé -->
+        <item name="colorControlActivated">#F5A623</item>
+        <item name="colorControlHighlight">#33F5A623</item>
+
+        <!-- Boutons OK / Annuler en gold -->
+        <item name="buttonBarPositiveButtonStyle">@style/GoldButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/GoldButton</item>
+    </style>
+
+    <style name="GoldButton" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:textColor">#F5A623</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

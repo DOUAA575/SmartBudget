@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Fond simple (couleur ou shape) -->
+    <background android:drawable="@color/ic_launcher_background"/>
+
+    <!-- Foreground avec inset pour éviter le crop -->
+    <foreground>
+        <inset
+            android:drawable="@drawable/logo_smartbudget"
+            android:inset="20%" />
+    </foreground>
+
+</adaptive-icon>
